@@ -2,3 +2,4 @@
 - We do not note the presence or absence of a diaeresis (if that is the only difference).
 - We do not note a variant where editions use iota adscript.
 - We do not note differences in capitalization *unless it would add or remove a named entity.* *E.g.* Θέμις is a goddess, but θέμις  is just a thing.
+- We do not note differences in punctuation unless they obviously assert a different syntax.
