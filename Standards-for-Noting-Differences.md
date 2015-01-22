@@ -1,0 +1,4 @@
+- When our Perseus text is tokenized for the benefit of syntactic analysis, but the editions are not, we *do not* note it. *E.g.* οὔτε (in editions), but οὔ τε (in the Perseus text).
+- We do not note the presence or absence of a diaeresis (if that is the only difference).
+- We do not note a variant where editions use iota adscript.
+- We do not note differences in capitalization *unless it would add or remove a named entity.* *E.g.* Θέμις is a goddess, but θέμις  is just a thing.
