@@ -10,7 +10,7 @@ We want the following fields for the syntax-tokenization:
 | field | value |
 |-------|-------|
 | sequence | 6941 |
-| CITE URN | urn:cite:fu:synTok_tlg0085_tlg003_fu.6941 |
+| CITE URN | urn:cite:fuClassics:synTok_tlg0085_tlg003_fu.6941 |
 | CTS URN | urn:cts:greekLit:tlg0085.tlg003.fu:1071@ἁγὼ[1] | 
 | Surface Form | ἁγὼ |
 
