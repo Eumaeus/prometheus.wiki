@@ -14,3 +14,11 @@ We want the following fields for the syntax-tokenization:
 | CTS URN | urn:cts:greekLit:tlg0085.tlg003.fu:1071@ἁγὼ[1] | 
 | Surface Form | ἁγὼ |
 
+For alignment, we want:
+
+| field | value |
+|-------|-------|
+| sequence| 6941 |
+| CITE URN | urn:cite:fuClassics:synTok_tlg0085_tlg003_fu.6941 |
+| ORCA URN | urn:cite:fuClassics:syntaxOrca.2344 |
+
