@@ -22,3 +22,10 @@ For alignment, we want:
 | CITE URN | urn:cite:fuClassics:synTok_tlg0085_tlg003_fu.6941 |
 | ORCA URN | urn:cite:fuClassics:syntaxOrca.2344 |
 
+From a merge of these two, we get the file necessary for generating an Analytical Exemplar.
+
+The sequence needs to be:
+
+1. Generate syntax-tokens from XML.
+1. Interleave additional analysis based on the syntax file.
+1. Generate ORCA URNs with a new sequence.
