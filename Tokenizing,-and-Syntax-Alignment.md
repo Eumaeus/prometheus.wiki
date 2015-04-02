@@ -5,6 +5,8 @@ Once we have an XML version of an edition, we need to do two things; these are s
 
 This is the case because the Perseus Treebank will, for example, split `οὔτε` into two tokens, `οὔ` and `τε`.
 
+:lol:
+
 We want the following fields for the syntax-tokenization:
 
 | field | value |
